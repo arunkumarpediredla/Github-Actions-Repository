@@ -41,5 +41,5 @@ jobs:
         sudo apt update
         sudo apt install gitleaks -y
     - name: GitLeaks code scan
-      run: gitleaks git -b gitleaks-report.json
+      run: gitleaks detect source . -r gitleaks-report.json
 
