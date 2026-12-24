@@ -25,6 +25,7 @@ jobs:
 
   securtiy-check:
     runs-on: ubuntu-latest
+    needs: compile
 
     steps:
     - uses: actions/checkout@v4
